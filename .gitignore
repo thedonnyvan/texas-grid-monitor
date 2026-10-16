@@ -1,0 +1,16 @@
+# Secrets: never upload API keys
+.env
+apikey.txt
+
+# Generated data (rebuilt by the scripts)
+grid.db
+tableau/*.csv
+*.hyper
+
+# Run logs
+logs/
+
+# Python and Mac clutter
+__pycache__/
+*.pyc
+.DS_Store
